@@ -31,6 +31,8 @@ the eyes.
 **Video editor**
 - The classic layout: tray on the left, stage in the middle, timeline below
 - Scenes, movement paths, enter and exit slides, camera shots, effects and speech bubbles
+- The classic GoAnimate fonts for bubbles, with bold where a font has it, or any
+  installed font or TTF, OTF or WOFF file. The list shows each font in itself
 - Enter and exit effects from the original: fade, wipe, iris, blinds, pixel
   dissolve, blur and photo flash
 - Videos that mix themes: choose another theme in the menu at the top and its
@@ -105,7 +107,7 @@ Zapper is developed and tested on Linux. Other systems have not been tried.
 
 The themes are **not** in this repository. Zapper reads them from a copy of Wrapper:
 Offline. Put `wrapper-offline-main` in your home folder, or point Zapper at its
-store (the folder with `themelist.xml` in it):
+store (the folder with `themelist.xml` in it). The fonts are found in the same copy:
 
 ```sh
 export ZAPPER_ASSETS=/path/to/the/store

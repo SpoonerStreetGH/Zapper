@@ -11,6 +11,7 @@ mod creator_panels;
 mod creator_stage;
 mod dialogs;
 mod edit;
+mod fonts;
 mod history;
 mod icons;
 mod layers;

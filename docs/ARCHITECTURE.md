@@ -61,6 +61,15 @@ account or a faked sender.
 These pages can change or close at any time. To see which voices still work:
 `cargo run -p zapper-audio --example voices -- readloud`.
 
+## Fonts
+
+`zapper-assets/src/fonts.rs` finds fonts in three places: `go/font` in Wrapper: Offline
+(`ZAPPER_FONTS` can name another folder), the computer's own font folders, and `fonts` in
+Zapper's data folder, where files the user opens are copied. A classic font is an SWF file and
+is rebuilt as TrueType data when it is needed, so everything else only sees normal font files.
+A bubble keeps where its font is from and its name, such as `classic:Lato`. If that font is
+missing, the built-in Droid Sans Bold is drawn instead.
+
 ## Where files live
 
 - Assets: the first Wrapper: Offline store that is found, or `ZAPPER_ASSETS`.

@@ -95,7 +95,10 @@ optional, for people who have their own copy of the files.
 
 ## Getting started
 
-Zapper is developed and tested on Linux. Other systems have not been tried.
+Zapper is developed and tested on Linux. On Windows 11, double-click
+`assets/windows/install.bat`: it installs what is missing, offers to download the
+artwork, builds Zapper and adds it to the Start menu. The steps below do the same by
+hand; start Zapper with `assets/windows/Zapper.bat` then.
 
 **1. Install what it needs**
 

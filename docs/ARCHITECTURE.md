@@ -111,3 +111,6 @@ the comment above it in `app_tests.rs` for how to run it safely.
 
 `assets/linux/install.sh` adds Zapper to the application menu. Wayland desktops
 only show a window's own icon after that.
+
+On Windows `assets/windows/install.bat` adds it to the Start menu, with `zapper.ico`, which
+is made from `assets/brand/zapper-icon.png`. `Zapper.bat` sets `HOME` for Zapper and starts it.

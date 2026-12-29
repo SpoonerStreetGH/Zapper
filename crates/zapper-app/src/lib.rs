@@ -15,6 +15,7 @@ mod history;
 mod icons;
 mod layers;
 mod library;
+mod mic;
 mod movie_import;
 mod panel;
 mod playback;

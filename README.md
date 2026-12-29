@@ -99,7 +99,7 @@ Zapper is developed and tested on Linux. Other systems have not been tried.
 
 - [Rust](https://rustup.rs)
 - `ffmpeg` (with `ffplay`), `espeak-ng` and `curl`
-- For the microphone: `pw-record`, `parecord` or `arecord`
+- For the microphone on Linux: `pw-record`, `parecord` or `arecord` (on Windows, `ffmpeg` does it)
 
 **2. Get the classic artwork**
 
@@ -139,7 +139,7 @@ zapper-cli export movie.zip movie.mp4 --height 1080
   Zapper keeps the key in a private file on your computer, never in a project, and
   does not keep a password. The company may charge you for what you use.
 - **Cepstral's website no longer gives out sounds.** Zapper uses Cepstral's own
-  program for Linux instead, if you have it. Sharing videos with those voices
+  program instead, if you have it. Sharing videos with those voices
   needs a licence from Cepstral.
 - **Not every old voice is back.** The ones that are gone use `espeak-ng`.
 - **It is still being worked on.** Save often, and expect a few rough edges.

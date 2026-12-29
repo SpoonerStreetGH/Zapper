@@ -14,7 +14,8 @@ SWF files are only ever read as data. Nothing runs ActionScript.
 
 Programs needed at run time: `ffmpeg`, `ffplay`, `espeak-ng`, and `curl` for the
 original voices. Recording a voice
-also needs `pw-record`, `parecord` or `arecord`.
+also needs `pw-record`, `parecord` or `arecord` on Linux; on Windows `ffmpeg` records, from the
+first microphone or the one with `ZAPPER_MIC` in its name.
 
 ## Where the editor's parts are
 
@@ -50,8 +51,8 @@ keys or sign-ins that belong to somebody else, such as the ones found in other
 programs. iSpeech's demo key is of no use: it adds an announcement to every line.
 
 Cepstral's demo page answers with links to sounds that do not exist, so its voices come
-from its own program: `swift`, in `/opt/swift/bin` or on the `PATH` with a `voices`
-folder next to its `bin`.
+from its own program: `swift`, in `SWIFT_HOME`, `/opt/swift` (`Cepstral` in the program
+folder on Windows) or on the `PATH`, with a `voices` folder there or next to its `bin`.
 
 Not used: VoiceForge (its terms give paid users downloads, but there is no interface for
 other programs), and the ways into TikTok and Streamlabs that need somebody else's
